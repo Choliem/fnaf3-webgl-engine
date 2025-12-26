@@ -1,0 +1,49 @@
+00:04.484  operator         | Deleted 1 object(s)
+20:19:54 | INFO: Data are loaded, start creating Blender stuff
+20:19:54 | INFO: Blender create Mesh node Body_Geo_Springtrap_Skeleton_0
+20:19:54 | INFO: Blender create Mesh node Body_Geo_Springtrap_Body_0
+20:19:54 | INFO: Blender create Mesh node Body_Geo_Springtrap_Eyes_0
+20:19:54 | INFO: glTF import finished in 0.49s
+------------------------------
+REKAP DATA PROYEK GRAFKOM
+------------------------------
+
+[DAFTAR ANIMASI]
+- SpringTrap--Charge
+- SpringTrap--ChargePose
+- SpringTrap--CPU(Lurch)
+- SpringTrap--CPU(Revive)
+- SpringTrap--CPU(Shutdown)
+- SpringTrap--CPU(Shutdown)_FinalPose
+- SpringTrap--Decloaked
+- SpringTrap--Glimpse
+- SpringTrap--Glimpse (1)
+- SpringTrap--Glimpse (2)
+- SpringTrap--Haywire
+- SpringTrap--Idle
+- SpringTrap--Jumpscare
+- SpringTrap--JumpscareFinalPose
+- SpringTrap--Shocked
+- SpringTrap--Shutdown
+- SpringTrap--ShutdownFinalPose
+
+[DAFTAR OBJEK & TRANSFORM]
+Nama: Object_7
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.80, l=1.41, t=2.96
+Nama: Object_8
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.68, l=1.42, t=2.90
+Nama: Object_9
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.25, l=0.13, t=0.15
+Nama: Icosphere
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.90, l=2.00, t=2.00
+
+[DAFTAR MATERIAL]
+- Dots Stroke
+- Material
+- Springtrap_Body
+- Springtrap_Eyes
+- Springtrap_Skeleton

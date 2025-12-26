@@ -1,0 +1,1521 @@
+00:03.703  operator         | Deleted 1 object(s)
+06:04:11 | INFO: Data are loaded, start creating Blender stuff
+06:04:11 | INFO: Blender create Mesh node Object_171
+06:04:11 | INFO: Blender create Mesh node Object_28
+06:04:11 | INFO: Blender create Mesh node Object_29
+06:04:11 | INFO: Blender create Mesh node Object_22
+06:04:11 | INFO: Blender create Mesh node Object_23
+06:04:11 | INFO: Blender create Mesh node Object_24
+06:04:11 | INFO: Blender create Mesh node Object_25
+06:04:11 | INFO: Blender create Mesh node Object_26
+06:04:11 | INFO: Blender create Mesh node Object_27
+06:04:11 | INFO: Blender create Mesh node Object_30
+06:04:11 | INFO: Blender create Mesh node Object_31
+06:04:11 | INFO: Blender create Mesh node Object_32
+06:04:11 | INFO: Blender create Mesh node Object_33
+06:04:11 | INFO: Blender create Mesh node Object_34
+06:04:11 | INFO: Blender create Mesh node Object_35
+06:04:11 | INFO: Blender create Mesh node Object_36
+06:04:11 | INFO: Blender create Mesh node Object_37
+06:04:11 | INFO: Blender create Mesh node Object_38
+06:04:11 | INFO: Blender create Mesh node Object_39
+06:04:11 | INFO: Blender create Mesh node Object_40
+06:04:11 | INFO: Blender create Mesh node Object_41
+06:04:11 | INFO: Blender create Mesh node Object_62
+06:04:11 | INFO: Blender create Mesh node Object_63
+06:04:11 | INFO: Blender create Mesh node Object_64
+06:04:11 | INFO: Blender create Mesh node Object_65
+06:04:11 | INFO: Blender create Mesh node Object_66
+06:04:11 | INFO: Blender create Mesh node Object_67
+06:04:11 | INFO: Blender create Mesh node Object_68
+06:04:11 | INFO: Blender create Mesh node Object_69
+06:04:11 | INFO: Blender create Mesh node Object_70
+06:04:11 | INFO: Blender create Mesh node Object_172
+06:04:11 | INFO: Blender create Mesh node Object_173
+06:04:11 | INFO: Blender create Mesh node Object_175
+06:04:11 | INFO: Blender create Mesh node Object_176
+06:04:11 | INFO: Blender create Mesh node Object_177
+06:04:11 | INFO: Blender create Mesh node Object_178
+06:04:11 | INFO: Blender create Mesh node Object_179
+06:04:11 | INFO: Blender create Mesh node Object_180
+06:04:11 | INFO: Blender create Mesh node Object_181
+06:04:11 | INFO: Blender create Mesh node Object_182
+06:04:11 | INFO: Blender create Mesh node Object_183
+06:04:11 | INFO: Blender create Mesh node Object_184
+06:04:11 | INFO: Blender create Mesh node Object_185
+06:04:11 | INFO: Blender create Mesh node Object_186
+06:04:11 | INFO: Blender create Mesh node Object_187
+06:04:11 | INFO: Blender create Mesh node Object_188
+06:04:11 | INFO: Blender create Mesh node Object_189
+06:04:11 | INFO: Blender create Mesh node Object_190
+06:04:11 | INFO: Blender create Mesh node Object_192
+06:04:11 | INFO: Blender create Mesh node Object_193
+06:04:11 | INFO: Blender create Mesh node Object_194
+06:04:11 | INFO: Blender create Mesh node Object_196
+06:04:11 | INFO: Blender create Mesh node Object_197
+06:04:11 | INFO: Blender create Mesh node Object_198
+06:04:11 | INFO: Blender create Mesh node Object_199
+06:04:11 | INFO: Blender create Mesh node Object_201
+06:04:11 | INFO: Blender create Mesh node Object_202
+06:04:11 | INFO: Blender create Mesh node Object_203
+06:04:11 | INFO: Blender create Mesh node Object_204
+06:04:11 | INFO: Blender create Mesh node Object_205
+06:04:11 | INFO: Blender create Mesh node Object_206
+06:04:11 | INFO: Blender create Mesh node Object_207
+06:04:11 | INFO: Blender create Mesh node Object_208
+06:04:11 | INFO: Blender create Mesh node Object_209
+06:04:11 | INFO: Blender create Mesh node Object_210
+06:04:11 | INFO: Blender create Mesh node Object_211
+06:04:11 | INFO: Blender create Mesh node Object_212
+06:04:11 | INFO: Blender create Mesh node Object_213
+06:04:11 | INFO: Blender create Mesh node Object_214
+06:04:11 | INFO: Blender create Mesh node Object_215
+06:04:11 | INFO: Blender create Mesh node Object_216
+06:04:11 | INFO: Blender create Mesh node Object_217
+06:04:11 | INFO: Blender create Mesh node Object_218
+06:04:11 | INFO: Blender create Mesh node Object_219
+06:04:11 | INFO: Blender create Mesh node Object_220
+06:04:11 | INFO: Blender create Mesh node Object_221
+06:04:11 | INFO: Blender create Mesh node Object_222
+06:04:11 | INFO: Blender create Mesh node Object_223
+06:04:11 | INFO: Blender create Mesh node Object_224
+06:04:11 | INFO: Blender create Mesh node Object_225
+06:04:11 | INFO: Blender create Mesh node Object_226
+06:04:11 | INFO: Blender create Mesh node Object_227
+06:04:11 | INFO: Blender create Mesh node Object_228
+06:04:11 | INFO: Blender create Mesh node Object_229
+06:04:11 | INFO: Blender create Mesh node Object_230
+06:04:11 | INFO: Blender create Mesh node Object_231
+06:04:11 | INFO: Blender create Mesh node Object_232
+06:04:11 | INFO: Blender create Mesh node Object_233
+06:04:11 | INFO: Blender create Mesh node Object_234
+06:04:11 | INFO: Blender create Mesh node Object_235
+06:04:11 | INFO: Blender create Mesh node Object_236
+06:04:11 | INFO: Blender create Mesh node Object_237
+06:04:11 | INFO: Blender create Mesh node Object_238
+06:04:11 | INFO: Blender create Mesh node Object_240
+06:04:11 | INFO: Blender create Mesh node Object_241
+06:04:11 | INFO: Blender create Mesh node Object_242
+06:04:11 | INFO: Blender create Mesh node Object_243
+06:04:11 | INFO: Blender create Mesh node Object_245
+06:04:11 | INFO: Blender create Mesh node Object_244
+06:04:11 | INFO: Blender create Mesh node Object_247
+06:04:11 | INFO: Blender create Mesh node Object_246
+06:04:11 | INFO: Blender create Mesh node Object_248
+06:04:11 | INFO: Blender create Mesh node Object_249
+06:04:11 | INFO: Blender create Mesh node Object_250
+06:04:11 | INFO: Blender create Mesh node Object_251
+06:04:11 | INFO: Blender create Mesh node Object_252
+06:04:11 | INFO: Blender create Mesh node Object_253
+06:04:11 | INFO: Blender create Mesh node Object_254
+06:04:11 | INFO: Blender create Mesh node Object_255
+06:04:11 | INFO: Blender create Mesh node Object_256
+06:04:11 | INFO: Blender create Mesh node Object_259
+06:04:11 | INFO: Blender create Mesh node Object_258
+06:04:11 | INFO: Blender create Mesh node Object_60
+06:04:11 | INFO: Blender create Mesh node Object_56
+06:04:11 | INFO: Blender create Mesh node Object_57
+06:04:11 | INFO: Blender create Mesh node Object_58
+06:04:11 | INFO: Blender create Mesh node Object_59
+06:04:11 | INFO: Blender create Mesh node Object_45
+06:04:11 | INFO: Blender create Mesh node Object_46
+06:04:11 | INFO: Blender create Mesh node Object_47
+06:04:11 | INFO: Blender create Mesh node Object_48
+06:04:11 | INFO: Blender create Mesh node Object_49
+06:04:11 | INFO: Blender create Mesh node Object_42
+06:04:11 | INFO: Blender create Mesh node Object_43
+06:04:11 | INFO: Blender create Mesh node Object_44
+06:04:11 | INFO: Blender create Mesh node Object_50
+06:04:11 | INFO: Blender create Mesh node Object_51
+06:04:11 | INFO: Blender create Mesh node Object_52
+06:04:11 | INFO: Blender create Mesh node Object_53
+06:04:11 | INFO: Blender create Mesh node Object_54
+06:04:11 | INFO: Blender create Mesh node Object_55
+06:04:11 | INFO: Blender create Mesh node Object_61
+06:04:11 | INFO: Blender create Mesh node Object_13
+06:04:11 | INFO: Blender create Mesh node Object_14
+06:04:11 | INFO: Blender create Mesh node Object_15
+06:04:11 | INFO: Blender create Mesh node Object_16
+06:04:11 | INFO: Blender create Mesh node Object_17
+06:04:11 | INFO: Blender create Mesh node Object_18
+06:04:11 | INFO: Blender create Mesh node Object_12
+06:04:11 | INFO: Blender create Mesh node Object_11
+06:04:11 | INFO: Blender create Mesh node Object_5
+06:04:11 | INFO: Blender create Mesh node Object_6
+06:04:11 | INFO: Blender create Mesh node Object_7
+06:04:11 | INFO: Blender create Mesh node Object_8
+06:04:11 | INFO: Blender create Mesh node Object_1
+06:04:11 | INFO: Blender create Mesh node Object_0
+06:04:11 | INFO: Blender create Mesh node Object_2
+06:04:11 | INFO: Blender create Mesh node Object_3
+06:04:11 | INFO: Blender create Mesh node Object_4
+06:04:11 | INFO: Blender create Mesh node Object_9
+06:04:11 | INFO: Blender create Mesh node Object_10
+06:04:11 | INFO: Blender create Mesh node Object_19
+06:04:11 | INFO: Blender create Mesh node Object_20
+06:04:11 | INFO: Blender create Mesh node Object_21
+06:04:11 | INFO: Blender create Mesh node Object_260
+06:04:11 | INFO: Blender create Mesh node Object_261
+06:04:11 | INFO: Blender create Mesh node Object_262
+06:04:11 | INFO: Blender create Mesh node Object_264
+06:04:11 | INFO: Blender create Mesh node Object_265
+06:04:11 | INFO: Blender create Mesh node Object_266
+06:04:11 | INFO: Blender create Mesh node Object_267
+06:04:11 | INFO: Blender create Mesh node Object_268
+06:04:11 | INFO: Blender create Mesh node Object_269
+06:04:11 | INFO: Blender create Mesh node Object_271
+06:04:11 | INFO: Blender create Mesh node Object_272
+06:04:11 | INFO: Blender create Mesh node Object_270
+06:04:11 | INFO: Blender create Mesh node Object_71
+06:04:11 | INFO: Blender create Mesh node Object_72
+06:04:11 | INFO: Blender create Mesh node Object_73
+06:04:11 | INFO: Blender create Mesh node Object_74
+06:04:11 | INFO: Blender create Mesh node Object_273
+06:04:11 | INFO: Blender create Mesh node Object_274
+06:04:11 | INFO: Blender create Mesh node Object_275
+06:04:11 | INFO: Blender create Mesh node Object_276
+06:04:11 | INFO: Blender create Mesh node Object_277
+06:04:11 | INFO: Blender create Mesh node Object_278
+06:04:11 | INFO: Blender create Mesh node Object_279
+06:04:11 | INFO: Blender create Mesh node Object_280
+06:04:11 | INFO: Blender create Mesh node Object_281
+06:04:11 | INFO: Blender create Mesh node Object_282
+06:04:11 | INFO: Blender create Mesh node Object_283
+06:04:11 | INFO: Blender create Mesh node Object_284
+06:04:11 | INFO: Blender create Mesh node Object_285
+06:04:11 | INFO: Blender create Mesh node Object_286
+06:04:11 | INFO: Blender create Mesh node Object_287
+06:04:11 | INFO: Blender create Mesh node Object_288
+06:04:11 | INFO: Blender create Mesh node Object_77
+06:04:11 | INFO: Blender create Mesh node Object_79
+06:04:11 | INFO: Blender create Mesh node Object_82
+06:04:11 | INFO: Blender create Mesh node Object_81
+06:04:11 | INFO: Blender create Mesh node Object_84
+06:04:11 | INFO: Blender create Mesh node Object_83
+06:04:11 | INFO: Blender create Mesh node Object_86
+06:04:11 | INFO: Blender create Mesh node Object_85
+06:04:11 | INFO: Blender create Mesh node Object_88
+06:04:11 | INFO: Blender create Mesh node Object_87
+06:04:11 | INFO: Blender create Mesh node Object_90
+06:04:11 | INFO: Blender create Mesh node Object_89
+06:04:11 | INFO: Blender create Mesh node Object_92
+06:04:11 | INFO: Blender create Mesh node Object_91
+06:04:11 | INFO: Blender create Mesh node Object_93.001
+06:04:11 | INFO: Blender create Mesh node Object_93.002
+06:04:11 | INFO: Blender create Mesh node Object_93.003
+06:04:11 | INFO: Blender create Mesh node Object_93.004
+06:04:11 | INFO: Blender create Mesh node Object_93.005
+06:04:11 | INFO: Blender create Mesh node Object_93.006
+06:04:11 | INFO: Blender create Mesh node Object_93.007
+06:04:11 | INFO: Blender create Mesh node Object_93.009
+06:04:11 | INFO: Blender create Mesh node Object_93.010
+06:04:11 | INFO: Blender create Mesh node Object_93.011
+06:04:11 | INFO: Blender create Mesh node Object_93.012
+06:04:11 | INFO: Blender create Mesh node Object_93.013
+06:04:11 | INFO: Blender create Mesh node Object_93.014
+06:04:11 | INFO: Blender create Mesh node Object_93.015
+06:04:11 | INFO: Blender create Mesh node Object_93.016
+06:04:11 | INFO: Blender create Mesh node Object_93.018
+06:04:11 | INFO: Blender create Mesh node Object_93.019
+06:04:11 | INFO: Blender create Mesh node Object_93.020
+06:04:11 | INFO: Blender create Mesh node Object_93.021
+06:04:11 | INFO: Blender create Mesh node Object_93.022
+06:04:11 | INFO: Blender create Mesh node Object_93.023
+06:04:11 | INFO: Blender create Mesh node Object_93.024
+06:04:11 | INFO: Blender create Mesh node Object_93.025
+06:04:11 | INFO: Blender create Mesh node Object_93.026
+06:04:11 | INFO: Blender create Mesh node Object_93.027
+06:04:11 | INFO: Blender create Mesh node Object_93.028
+06:04:11 | INFO: Blender create Mesh node Object_93.029
+06:04:11 | INFO: Blender create Mesh node Object_93.030
+06:04:11 | INFO: Blender create Mesh node Object_93.031
+06:04:11 | INFO: Blender create Mesh node Object_93.032
+06:04:11 | INFO: Blender create Mesh node Object_93.033
+06:04:11 | INFO: Blender create Mesh node Object_93.034
+06:04:11 | INFO: Blender create Mesh node Object_93.035
+06:04:11 | INFO: Blender create Mesh node Object_93.036
+06:04:11 | INFO: Blender create Mesh node Object_93.037
+06:04:11 | INFO: Blender create Mesh node Object_93.038
+06:04:11 | INFO: Blender create Mesh node Object_93.039
+06:04:11 | INFO: Blender create Mesh node Object_93.040
+06:04:11 | INFO: Blender create Mesh node Object_93.041
+06:04:11 | INFO: Blender create Mesh node Object_93.042
+06:04:11 | INFO: Blender create Mesh node Object_93.043
+06:04:11 | INFO: Blender create Mesh node Object_93.044
+06:04:11 | INFO: Blender create Mesh node Object_93.045
+06:04:11 | INFO: Blender create Mesh node Object_93.046
+06:04:11 | INFO: Blender create Mesh node Object_93.047
+06:04:11 | INFO: Blender create Mesh node Object_93.048
+06:04:11 | INFO: Blender create Mesh node Object_93.049
+06:04:11 | INFO: Blender create Mesh node Object_93.050
+06:04:11 | INFO: Blender create Mesh node Object_93.051
+06:04:11 | INFO: Blender create Mesh node Object_93.052
+06:04:11 | INFO: Blender create Mesh node Object_93.053
+06:04:11 | INFO: Blender create Mesh node Object_93.054
+06:04:11 | INFO: Blender create Mesh node Object_93.055
+06:04:11 | INFO: Blender create Mesh node Object_93.056
+06:04:11 | INFO: Blender create Mesh node Object_93.057
+06:04:11 | INFO: Blender create Mesh node Object_93.058
+06:04:11 | INFO: Blender create Mesh node Object_93.059
+06:04:11 | INFO: Blender create Mesh node Object_93.060
+06:04:11 | INFO: Blender create Mesh node Object_93.061
+06:04:11 | INFO: Blender create Mesh node Object_93.062
+06:04:11 | INFO: Blender create Mesh node Object_93.063
+06:04:11 | INFO: Blender create Mesh node Object_93.064
+06:04:11 | INFO: Blender create Mesh node Object_93.065
+06:04:11 | INFO: Blender create Mesh node Object_93.066
+06:04:11 | INFO: Blender create Mesh node Object_93.067
+06:04:11 | INFO: Blender create Mesh node Object_93.068
+06:04:11 | INFO: Blender create Mesh node Object_93.069
+06:04:11 | INFO: Blender create Mesh node Object_93.070
+06:04:11 | INFO: Blender create Mesh node Object_93.071
+06:04:11 | INFO: Blender create Mesh node Object_93.072
+06:04:11 | INFO: Blender create Mesh node Object_93.073
+06:04:11 | INFO: Blender create Mesh node Object_93.074
+06:04:11 | INFO: Blender create Mesh node Object_93.075
+06:04:11 | INFO: Blender create Mesh node Object_93.076
+06:04:11 | INFO: Blender create Mesh node Object_93.077
+06:04:11 | INFO: Blender create Mesh node Object_93.078
+06:04:11 | INFO: Blender create Mesh node Object_93.079
+06:04:11 | INFO: Blender create Mesh node Object_93.080
+06:04:11 | INFO: Blender create Mesh node Object_93.081
+06:04:11 | INFO: Blender create Mesh node Object_94
+06:04:11 | INFO: Blender create Mesh node Object_96
+06:04:11 | INFO: Blender create Mesh node Object_97
+06:04:11 | INFO: Blender create Mesh node Object_98
+06:04:11 | INFO: Blender create Mesh node Object_99
+06:04:11 | INFO: Blender create Mesh node Object_100
+06:04:11 | INFO: Blender create Mesh node Object_101
+06:04:11 | INFO: Blender create Mesh node Object_103.005
+06:04:11 | INFO: Blender create Mesh node Object_103.001
+06:04:11 | INFO: Blender create Mesh node Object_103.003
+06:04:11 | INFO: Blender create Mesh node Object_103.004
+06:04:11 | INFO: Blender create Mesh node Object_102
+06:04:11 | INFO: Blender create Mesh node Object_102.001
+06:04:11 | INFO: Blender create Mesh node Object_104
+06:04:11 | INFO: Blender create Mesh node Object_104.001
+06:04:11 | INFO: Blender create Mesh node Object_103.002
+06:04:11 | INFO: Blender create Mesh node Object_105
+06:04:11 | INFO: Blender create Mesh node Object_106
+06:04:11 | INFO: Blender create Mesh node Object_107
+06:04:11 | INFO: Blender create Mesh node Object_108
+06:04:11 | INFO: Blender create Mesh node Object_109
+06:04:11 | INFO: Blender create Mesh node Object_110
+06:04:11 | INFO: Blender create Mesh node Object_118
+06:04:11 | INFO: Blender create Mesh node Object_115
+06:04:11 | INFO: Blender create Mesh node Object_116
+06:04:11 | INFO: Blender create Mesh node Object_117
+06:04:11 | INFO: Blender create Mesh node Object_119
+06:04:11 | INFO: Blender create Mesh node Object_120
+06:04:11 | INFO: Blender create Mesh node Object_111
+06:04:11 | INFO: Blender create Mesh node Object_112
+06:04:11 | INFO: Blender create Mesh node Object_113
+06:04:11 | INFO: Blender create Mesh node Object_114
+06:04:11 | INFO: Blender create Mesh node Object_127
+06:04:11 | INFO: Blender create Mesh node Object_125
+06:04:11 | INFO: Blender create Mesh node Object_126
+06:04:11 | INFO: Blender create Mesh node Object_128
+06:04:11 | INFO: Blender create Mesh node Object_129
+06:04:11 | INFO: Blender create Mesh node Object_130
+06:04:11 | INFO: Blender create Mesh node Object_121
+06:04:11 | INFO: Blender create Mesh node Object_122
+06:04:11 | INFO: Blender create Mesh node Object_123
+06:04:11 | INFO: Blender create Mesh node Object_124
+06:04:11 | INFO: Blender create Mesh node Object_135
+06:04:11 | INFO: Blender create Mesh node Object_136
+06:04:11 | INFO: Blender create Mesh node Object_137
+06:04:11 | INFO: Blender create Mesh node Object_138
+06:04:11 | INFO: Blender create Mesh node Object_139
+06:04:11 | INFO: Blender create Mesh node Object_140
+06:04:11 | INFO: Blender create Mesh node Object_131
+06:04:11 | INFO: Blender create Mesh node Object_132
+06:04:11 | INFO: Blender create Mesh node Object_133
+06:04:11 | INFO: Blender create Mesh node Object_134
+06:04:11 | INFO: Blender create Mesh node Object_147
+06:04:11 | INFO: Blender create Mesh node Object_145
+06:04:11 | INFO: Blender create Mesh node Object_146
+06:04:11 | INFO: Blender create Mesh node Object_148
+06:04:11 | INFO: Blender create Mesh node Object_149
+06:04:11 | INFO: Blender create Mesh node Object_150
+06:04:11 | INFO: Blender create Mesh node Object_141
+06:04:11 | INFO: Blender create Mesh node Object_142
+06:04:11 | INFO: Blender create Mesh node Object_143
+06:04:11 | INFO: Blender create Mesh node Object_144
+06:04:11 | INFO: Blender create Mesh node Object_157
+06:04:11 | INFO: Blender create Mesh node Object_155
+06:04:11 | INFO: Blender create Mesh node Object_156
+06:04:11 | INFO: Blender create Mesh node Object_158
+06:04:11 | INFO: Blender create Mesh node Object_159
+06:04:11 | INFO: Blender create Mesh node Object_160
+06:04:11 | INFO: Blender create Mesh node Object_151
+06:04:11 | INFO: Blender create Mesh node Object_152
+06:04:11 | INFO: Blender create Mesh node Object_153
+06:04:11 | INFO: Blender create Mesh node Object_154
+06:04:11 | INFO: Blender create Mesh node Object_161
+06:04:11 | INFO: Blender create Mesh node Object_162
+06:04:11 | INFO: Blender create Mesh node Object_163
+06:04:11 | INFO: Blender create Mesh node Object_164
+06:04:11 | INFO: Blender create Mesh node Object_165
+06:04:11 | INFO: Blender create Mesh node Object_166
+06:04:11 | INFO: Blender create Mesh node Object_167
+06:04:11 | INFO: Blender create Mesh node Object_168
+06:04:11 | INFO: Blender create Mesh node Object_169
+06:04:11 | INFO: Blender create Mesh node Object_170
+06:04:11 | INFO: Blender create Mesh node Object_290
+06:04:11 | INFO: Blender create Mesh node Object_289
+06:04:11 | INFO: Blender create Mesh node Object_267.001
+06:04:11 | INFO: Blender create Mesh node Object_244.001
+06:04:11 | INFO: Blender create Mesh node Object_245.001
+06:04:12 | INFO: glTF import finished in 0.65s
+------------------------------
+REKAP DATA PROYEK GRAFKOM
+------------------------------
+
+[DAFTAR ANIMASI]
+Tidak ada animasi.
+
+[DAFTAR OBJEK & TRANSFORM]
+Nama: Object_369
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=71.64, l=67.02, t=7.99
+Nama: Object_67
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.43, l=1.14, t=0.88
+Nama: Object_69
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.67, l=0.54, t=0.26
+Nama: Object_55
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.40, l=0.81, t=1.11
+Nama: Object_56
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.84, l=0.43, t=0.49
+Nama: Object_58
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.34, l=0.26, t=0.28
+Nama: Object_61
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.63, l=0.04, t=0.67
+Nama: Object_63
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.39, l=0.73, t=1.03
+Nama: Object_64
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.25, l=0.65, t=0.93
+Nama: Object_71
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.77, l=0.77, t=0.52
+Nama: bunny_eyes
+  > Posisi: x=30.15, y=29.37, z=4.89
+  > Dimensi: p=0.30, l=0.30, t=0.30
+Nama: Object_75
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.12, l=0.62, t=1.48
+Nama: Object_76
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.98, l=0.53, t=1.33
+Nama: Object_78
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.73, l=0.36, t=0.39
+Nama: Object_80
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.19, l=0.24, t=0.25
+Nama: Object_82
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.45, l=1.26, t=1.66
+Nama: Object_83
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.24, l=1.09, t=1.51
+Nama: Object_85
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.50, l=0.02, t=1.66
+Nama: Object_87
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.85, l=0.20, t=2.01
+Nama: Object_89
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.55, l=1.55, t=0.62
+Nama: Object_91
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.00, l=0.06, t=4.39
+Nama: Object_135
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.15, l=0.20, t=0.39
+Nama: Object_137
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.12, l=1.12, t=0.75
+Nama: Object_139
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.81, l=0.74, t=0.43
+Nama: Object_141
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.76, l=0.74, t=0.42
+Nama: Object_142
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.24, l=0.25, t=0.15
+Nama: Object_144
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.50, l=0.70, t=0.14
+Nama: Object_146
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.53, l=1.57, t=1.44
+Nama: Object_147
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.41, l=1.45, t=1.32
+Nama: chica_eyes
+  > Posisi: x=-0.78, y=42.06, z=0.72
+  > Dimensi: p=0.30, l=0.30, t=0.30
+Nama: Object_371
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.48, l=0.61, t=1.05
+Nama: Object_373
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.20, l=0.72, t=1.05
+Nama: Object_376
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=55.49, l=40.76, t=6.53
+Nama: Object_378
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.38, l=0.22, t=1.12
+Nama: Object_380
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.12, l=0.95, t=0.20
+Nama: Object_382
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=6.46, l=3.19, t=1.96
+Nama: Object_384
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=7.77, l=3.79, t=0.19
+Nama: Object_386
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=7.58, l=3.70, t=0.38
+Nama: Object_388
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=7.40, l=3.52, t=2.25
+Nama: Object_390
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=6.93, l=1.50, t=1.66
+Nama: Object_392
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.38, l=0.07, t=0.59
+Nama: Object_394
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.26, l=0.12, t=0.18
+Nama: Object_395
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.03, l=0.00, t=0.05
+Nama: Object_397
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.10, l=0.05, t=0.06
+Nama: Object_399
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.59, l=0.51, t=1.05
+Nama: Object_401
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.72, l=0.17, t=1.05
+Nama: Object_403
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.73, l=1.77, t=0.01
+Nama: exit_banner
+  > Posisi: x=36.85, y=59.49, z=6.48
+  > Dimensi: p=2.02, l=0.21, t=1.14
+Nama: Object_409
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.10, l=0.30, t=0.28
+Nama: Object_411
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.12, l=1.43, t=0.01
+Nama: Object_413
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.35, l=0.00, t=0.54
+Nama: Object_417
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=19.59, l=10.68, t=2.78
+Nama: Object_419
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=2.34, t=1.02
+Nama: COL_Vent
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=96.00, l=73.21, t=3.53
+Nama: Object_423
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.02, l=0.21, t=1.14
+Nama: Object_427
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.10, l=0.30, t=0.28
+Nama: Object_429
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.57, l=1.82, t=4.18
+Nama: Object_431
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.65, l=2.04, t=1.39
+Nama: Object_433
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.04, l=2.04, t=1.39
+Nama: Object_434
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.74, l=1.74, t=1.39
+Nama: Object_436
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.80, l=1.80, t=1.39
+Nama: Object_437
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.70, l=1.70, t=1.39
+Nama: Object_439
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.67, l=0.66, t=0.42
+Nama: Object_441
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.49, l=1.38, t=0.42
+Nama: Object_443
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.30, l=2.30, t=1.39
+Nama: Object_444
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.60, l=1.60, t=1.39
+Nama: Object_446
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.29, l=2.29, t=1.39
+Nama: Object_447
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.65, l=1.65, t=1.39
+Nama: Object_449
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.31, l=1.54, t=0.42
+Nama: Object_451
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.95, l=1.95, t=1.39
+Nama: Object_452
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.73, l=1.73, t=1.39
+Nama: Object_454
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.92, l=1.92, t=1.39
+Nama: Object_455
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.73, l=1.73, t=1.39
+Nama: Object_457
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.21, l=2.21, t=1.39
+Nama: Object_458
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.72, l=1.72, t=1.39
+Nama: Object_460
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.98, l=1.98, t=1.39
+Nama: Object_461
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.74, l=1.74, t=1.39
+Nama: Object_463
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.49, l=1.49, t=1.09
+Nama: Object_464
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.35, l=1.35, t=1.09
+Nama: Object_466
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.64, l=0.55, t=0.42
+Nama: Object_468
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.68, l=1.68, t=1.39
+Nama: Object_469
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.66, l=1.66, t=1.39
+Nama: Object_471
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.63, l=1.13, t=0.42
+Nama: Object_473
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.56, l=2.59, t=4.91
+Nama: Object_475
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.75, l=2.70, t=7.44
+Nama: Object_477
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.65, l=2.04, t=1.39
+Nama: Object_479
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.57, l=1.82, t=4.18
+Nama: Object_481
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.26, l=1.80, t=4.18
+Nama: Object_483
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.52, l=1.98, t=1.39
+Nama: Object_485
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.52, l=1.98, t=1.39
+Nama: Object_487
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.26, l=1.80, t=4.18
+Nama: Object_489
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.49, l=0.64, t=0.05
+Nama: Object_491
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.19, l=0.76, t=0.05
+Nama: Object_495
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.78, l=0.78, t=0.26
+Nama: Object_496
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.65, l=0.65, t=0.12
+Nama: Object_498
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.78, l=0.26, t=0.78
+Nama: red_lamp
+  > Posisi: x=33.78, y=30.63, z=6.62
+  > Dimensi: p=0.65, l=0.13, t=0.65
+Nama: ceilling_lamp_2_spot
+  > Posisi: x=44.45, y=3.25, z=6.90
+  > Dimensi: p=1.45, l=1.45, t=0.28
+Nama: Object_501
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.74, l=1.74, t=0.57
+Nama: ceilling_lamp_1_spot
+  > Posisi: x=30.21, y=4.48, z=6.90
+  > Dimensi: p=1.45, l=1.45, t=0.28
+Nama: Object_504
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.74, l=1.74, t=0.57
+Nama: Object_507
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.53, l=0.93, t=0.14
+Nama: Object_509
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.53, l=0.27, t=0.03
+Nama: Object_511
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.09, l=2.26, t=0.96
+Nama: Object_513
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.62, l=0.52, t=0.05
+Nama: Object_515
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.77, l=0.15, t=0.05
+Nama: Object_517
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=11.34, l=1.61, t=3.63
+Nama: Object_519
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.64, l=1.18, t=1.76
+Nama: Object_521
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.21, l=0.16, t=0.19
+Nama: Object_523
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.46, l=0.35, t=0.43
+Nama: COL_Walls
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=72.00, l=71.01, t=7.35
+Nama: COL_Frame
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=65.59, l=66.83, t=6.28
+Nama: Object_130
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.83, l=0.83, t=0.56
+Nama: Object_124
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.99, l=0.91, t=1.53
+Nama: Object_125
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.84, l=0.81, t=1.40
+Nama: Object_127
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.67, l=0.67, t=0.82
+Nama: Object_128
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.64, l=0.61, t=0.67
+Nama: Object_104
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.24, l=0.03, t=0.39
+Nama: Object_106
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.75, l=1.05, t=0.28
+Nama: Object_108
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.35, l=0.24, t=0.22
+Nama: Object_110
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.50, l=0.21, t=0.36
+Nama: Object_112
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.20, l=0.08, t=0.07
+Nama: Object_96
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.36, l=0.16, t=0.12
+Nama: Object_99
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.36, l=0.16, t=0.12
+Nama: Object_102
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.46, l=0.15, t=0.47
+Nama: Object_114
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.66, l=0.29, t=0.15
+Nama: Object_116
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.48, l=0.68, t=0.29
+Nama: Object_117
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.48, l=0.52, t=0.27
+Nama: Object_119
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.11, l=1.08, t=1.15
+Nama: Object_120
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.05, l=1.02, t=1.08
+Nama: Object_121
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.77, l=0.85, t=0.45
+Nama: Object_132
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.33, l=0.33, t=0.33
+Nama: Object_35
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.51, l=1.61, t=1.71
+Nama: Object_36
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.31, l=1.37, t=1.55
+Nama: Object_38
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.28, l=0.26, t=0.25
+Nama: Object_40
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.57, l=0.79, t=0.40
+Nama: Object_42
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.77, l=1.15, t=1.51
+Nama: Object_43
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.65, l=0.99, t=1.37
+Nama: Object_33
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.53, l=1.42, t=1.66
+Nama: Object_31
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.77, l=0.77, t=0.52
+Nama: Object_21
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.39, l=1.45, t=1.25
+Nama: Object_22
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.19, l=1.30, t=1.12
+Nama: Object_23
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.66, l=1.03, t=0.55
+Nama: Object_25
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.33, l=0.40, t=0.26
+Nama: Object_13
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.30, t=0.13
+Nama: Object_10
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.18, l=0.29, t=0.15
+Nama: Object_16
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.98, l=1.04, t=0.90
+Nama: Object_17
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.82, l=0.88, t=0.78
+Nama: Object_19
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.57, l=0.75, t=0.37
+Nama: Object_27
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.18, l=0.43, t=0.66
+Nama: Object_29
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.33, l=0.78, t=0.25
+Nama: Object_45
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.43, l=0.82, t=2.20
+Nama: Object_47
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.47, l=1.47, t=0.62
+Nama: Object_49
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.74, l=1.90, t=4.39
+Nama: Object_529
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.32, l=0.05, t=1.69
+Nama: Object_531
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.52, l=0.31, t=2.28
+Nama: Object_533
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.45, l=0.29, t=2.24
+Nama: Object_536
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.97, l=0.52, t=5.64
+Nama: Object_538
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.06, l=0.92, t=0.05
+Nama: Object_540
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.06, l=0.06, t=0.92
+Nama: Object_542
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.37, l=2.06, t=0.12
+Nama: Object_544
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.37, l=2.06, t=0.12
+Nama: COL_Cable
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=73.65, l=67.58, t=13.91
+Nama: COL_Roof
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=107.44, l=107.44, t=0.20
+Nama: Object_552
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=34.16, l=21.98, t=0.05
+Nama: COL_Floor
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=107.00, l=107.00, t=0.20
+Nama: Object_152
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.79, l=0.54, t=2.03
+Nama: Object_153
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.92, l=0.18, t=0.41
+Nama: Object_155
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.98, l=0.20, t=0.73
+Nama: Object_157
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.45, l=0.31, t=0.99
+Nama: Object_554
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.87, l=0.76, t=1.06
+Nama: Object_555
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.87, l=0.75, t=1.05
+Nama: Object_557
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.72, l=0.90, t=1.06
+Nama: Object_558
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.71, l=0.90, t=1.05
+Nama: Object_560
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.44, l=1.08, t=1.06
+Nama: Object_561
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.44, l=1.07, t=1.06
+Nama: Object_563
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.08, l=0.42, t=1.06
+Nama: Object_564
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.08, l=0.42, t=1.06
+Nama: Object_566
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.94, l=1.09, t=1.19
+Nama: Object_568
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.07, l=0.97, t=1.19
+Nama: Object_570
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.02, l=1.06, t=0.89
+Nama: Object_572
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.92, l=1.04, t=0.89
+Nama: Object_574
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.18, l=0.61, t=1.19
+Nama: Object_576
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.07, l=1.00, t=0.89
+Nama: Object_578
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.04, l=0.91, t=0.89
+Nama: Object_580
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.63, l=1.18, t=1.19
+Nama: Object_166
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.29, l=3.31, t=3.17
+Nama: COL_Doors
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=55.99, l=69.27, t=6.74
+Nama: Object_181
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.55, l=1.55, t=6.63
+Nama: Object_179
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.28, l=0.21, t=6.38
+Nama: Object_187
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.55, l=1.55, t=6.63
+Nama: Object_185
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.28, l=0.21, t=6.38
+Nama: Object_193
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.55, l=1.55, t=6.63
+Nama: Object_191
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.28, l=0.21, t=6.38
+Nama: Object_199
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.55, l=1.55, t=6.63
+Nama: Object_197
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.21, l=1.28, t=6.38
+Nama: Object_205
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.55, l=1.55, t=6.63
+Nama: Object_203
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.21, l=1.28, t=6.38
+Nama: Object_211
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.55, l=1.55, t=6.63
+Nama: Object_209
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.21, l=1.28, t=6.38
+Nama: star_group.001
+  > Posisi: x=14.40, y=23.43, z=5.81
+  > Dimensi: p=0.11, l=0.24, t=0.24
+Nama: star_group.002
+  > Posisi: x=14.09, y=26.66, z=7.12
+  > Dimensi: p=0.17, l=0.20, t=0.24
+Nama: star_group.003
+  > Posisi: x=14.45, y=26.24, z=6.95
+  > Dimensi: p=0.06, l=0.36, t=0.33
+Nama: star_group.004
+  > Posisi: x=15.34, y=25.71, z=7.11
+  > Dimensi: p=0.10, l=0.35, t=0.33
+Nama: star_group.005
+  > Posisi: x=14.36, y=21.64, z=6.58
+  > Dimensi: p=0.11, l=0.24, t=0.24
+Nama: star_group.006
+  > Posisi: x=14.99, y=22.38, z=6.91
+  > Dimensi: p=0.06, l=0.36, t=0.33
+Nama: star_group.007
+  > Posisi: x=15.03, y=23.89, z=6.81
+  > Dimensi: p=0.10, l=0.35, t=0.33
+Nama: star_group.009
+  > Posisi: x=13.69, y=24.72, z=6.30
+  > Dimensi: p=0.01, l=0.26, t=0.24
+Nama: star_group.010
+  > Posisi: x=12.98, y=24.91, z=6.84
+  > Dimensi: p=0.07, l=0.25, t=0.24
+Nama: star_group.011
+  > Posisi: x=13.56, y=23.00, z=6.25
+  > Dimensi: p=0.19, l=0.31, t=0.33
+Nama: star_group.012
+  > Posisi: x=12.45, y=22.68, z=6.41
+  > Dimensi: p=0.16, l=0.33, t=0.33
+Nama: star_group.013
+  > Posisi: x=12.84, y=23.73, z=6.57
+  > Dimensi: p=0.08, l=0.35, t=0.33
+Nama: star_group.014
+  > Posisi: x=13.51, y=23.96, z=6.37
+  > Dimensi: p=0.16, l=0.33, t=0.33
+Nama: star_group.015
+  > Posisi: x=10.24, y=22.76, z=5.30
+  > Dimensi: p=0.13, l=0.23, t=0.24
+Nama: star_group.016
+  > Posisi: x=11.98, y=24.31, z=6.00
+  > Dimensi: p=0.01, l=0.26, t=0.24
+Nama: star_group.018
+  > Posisi: x=9.67, y=23.81, z=5.55
+  > Dimensi: p=0.06, l=0.36, t=0.33
+Nama: star_group.019
+  > Posisi: x=8.90, y=23.67, z=5.67
+  > Dimensi: p=0.14, l=0.34, t=0.33
+Nama: star_group.020
+  > Posisi: x=10.22, y=24.63, z=5.71
+  > Dimensi: p=0.14, l=0.34, t=0.33
+Nama: star_group.021
+  > Posisi: x=9.73, y=25.07, z=5.88
+  > Dimensi: p=0.26, l=0.01, t=0.24
+Nama: star_group.022
+  > Posisi: x=8.88, y=25.01, z=6.14
+  > Dimensi: p=0.23, l=0.12, t=0.24
+Nama: star_group.023
+  > Posisi: x=7.63, y=26.40, z=6.41
+  > Dimensi: p=0.06, l=0.36, t=0.33
+Nama: star_group.024
+  > Posisi: x=9.22, y=24.36, z=5.87
+  > Dimensi: p=0.10, l=0.35, t=0.33
+Nama: star_group.025
+  > Posisi: x=8.81, y=24.05, z=5.60
+  > Dimensi: p=0.19, l=0.18, t=0.24
+Nama: star_group.026
+  > Posisi: x=7.94, y=24.85, z=6.11
+  > Dimensi: p=0.19, l=0.31, t=0.33
+Nama: star_group.027
+  > Posisi: x=7.83, y=24.09, z=6.42
+  > Dimensi: p=0.26, l=0.01, t=0.24
+Nama: star_group.028
+  > Posisi: x=7.33, y=23.49, z=5.11
+  > Dimensi: p=0.17, l=0.21, t=0.24
+Nama: star_group.029
+  > Posisi: x=8.04, y=23.07, z=6.25
+  > Dimensi: p=0.08, l=0.35, t=0.33
+Nama: star_group.030
+  > Posisi: x=5.84, y=22.33, z=5.57
+  > Dimensi: p=0.08, l=0.35, t=0.33
+Nama: star_group.031
+  > Posisi: x=3.67, y=21.85, z=5.62
+  > Dimensi: p=0.18, l=0.19, t=0.24
+Nama: star_group.032
+  > Posisi: x=4.50, y=22.65, z=5.68
+  > Dimensi: p=0.12, l=0.34, t=0.33
+Nama: star_group.033
+  > Posisi: x=5.85, y=24.24, z=5.73
+  > Dimensi: p=0.12, l=0.34, t=0.33
+Nama: star_group.034
+  > Posisi: x=5.38, y=25.51, z=5.90
+  > Dimensi: p=0.23, l=0.13, t=0.24
+Nama: star_group.035
+  > Posisi: x=5.02, y=26.68, z=6.16
+  > Dimensi: p=0.18, l=0.20, t=0.24
+Nama: star_group.036
+  > Posisi: x=4.93, y=24.49, z=5.90
+  > Dimensi: p=0.26, l=0.03, t=0.24
+Nama: star_group.037
+  > Posisi: x=4.11, y=25.62, z=6.22
+  > Dimensi: p=0.21, l=0.30, t=0.33
+Nama: star_group.038
+  > Posisi: x=3.14, y=26.37, z=6.43
+  > Dimensi: p=0.18, l=0.32, t=0.33
+Nama: star_group.039
+  > Posisi: x=4.31, y=25.12, z=5.86
+  > Dimensi: p=0.23, l=0.14, t=0.24
+Nama: star_group.040
+  > Posisi: x=4.82, y=23.87, z=5.89
+  > Dimensi: p=0.08, l=0.35, t=0.33
+Nama: star_group.041
+  > Posisi: x=4.29, y=24.16, z=5.13
+  > Dimensi: p=0.24, l=0.10, t=0.24
+Nama: star_group.042
+  > Posisi: x=5.13, y=23.35, z=5.32
+  > Dimensi: p=0.18, l=0.19, t=0.24
+Nama: star_group.043
+  > Posisi: x=3.11, y=24.94, z=6.13
+  > Dimensi: p=0.18, l=0.32, t=0.33
+Nama: star_group.044
+  > Posisi: x=0.73, y=26.51, z=6.08
+  > Dimensi: p=0.22, l=0.15, t=0.24
+Nama: star_group.045
+  > Posisi: x=2.72, y=23.92, z=6.27
+  > Dimensi: p=0.21, l=0.30, t=0.33
+Nama: star_group.046
+  > Posisi: x=2.95, y=23.10, z=6.44
+  > Dimensi: p=0.17, l=0.20, t=0.24
+Nama: star_group.047
+  > Posisi: x=0.32, y=21.98, z=6.89
+  > Dimensi: p=0.24, l=0.28, t=0.33
+Nama: star_group.048
+  > Posisi: x=-1.58, y=22.06, z=6.62
+  > Dimensi: p=0.13, l=0.23, t=0.24
+Nama: star_group.049
+  > Posisi: x=1.24, y=24.29, z=6.73
+  > Dimensi: p=0.27, l=0.25, t=0.33
+Nama: star_group.050
+  > Posisi: x=1.18, y=25.14, z=6.90
+  > Dimensi: p=0.21, l=0.16, t=0.24
+Nama: star_group.051
+  > Posisi: x=0.65, y=23.37, z=6.59
+  > Dimensi: p=0.24, l=0.28, t=0.33
+Nama: star_group.052
+  > Posisi: x=-0.47, y=22.91, z=6.68
+  > Dimensi: p=0.27, l=0.25, t=0.33
+Nama: star_group.053
+  > Posisi: x=-0.56, y=23.44, z=6.32
+  > Dimensi: p=0.25, l=0.09, t=0.24
+Nama: star_group.054
+  > Posisi: x=-1.69, y=23.28, z=6.36
+  > Dimensi: p=0.20, l=0.17, t=0.24
+Nama: star_group.055
+  > Posisi: x=-4.08, y=22.86, z=6.87
+  > Dimensi: p=0.02, l=0.36, t=0.33
+Nama: star_group.056
+  > Posisi: x=-5.90, y=23.11, z=6.67
+  > Dimensi: p=0.28, l=0.23, t=0.33
+Nama: star_group.057
+  > Posisi: x=-0.24, y=25.89, z=6.14
+  > Dimensi: p=0.19, l=0.31, t=0.33
+Nama: star_group.058
+  > Posisi: x=-1.50, y=26.48, z=6.03
+  > Dimensi: p=0.15, l=0.33, t=0.33
+Nama: star_group.059
+  > Posisi: x=-1.00, y=25.34, z=5.78
+  > Dimensi: p=0.22, l=0.15, t=0.24
+Nama: star_group.060
+  > Posisi: x=-3.80, y=26.21, z=6.71
+  > Dimensi: p=0.01, l=0.36, t=0.33
+Nama: star_group.061
+  > Posisi: x=-0.34, y=24.37, z=5.59
+  > Dimensi: p=0.26, l=0.05, t=0.24
+Nama: star_group.062
+  > Posisi: x=-1.04, y=24.19, z=6.36
+  > Dimensi: p=0.26, l=0.03, t=0.24
+Nama: star_group.063
+  > Posisi: x=-0.81, y=24.77, z=6.35
+  > Dimensi: p=0.15, l=0.33, t=0.33
+Nama: star_group.064
+  > Posisi: x=-1.90, y=24.61, z=6.19
+  > Dimensi: p=0.19, l=0.31, t=0.33
+Nama: star_group.065
+  > Posisi: x=-4.49, y=23.55, z=6.30
+  > Dimensi: p=0.25, l=0.07, t=0.24
+Nama: star_group.066
+  > Posisi: x=-6.00, y=23.85, z=6.34
+  > Dimensi: p=0.11, l=0.24, t=0.24
+Nama: star_group.067
+  > Posisi: x=-5.89, y=26.96, z=5.76
+  > Dimensi: p=0.08, l=0.25, t=0.24
+Nama: star_group.068
+  > Posisi: x=-6.25, y=25.12, z=6.17
+  > Dimensi: p=0.21, l=0.30, t=0.33
+Nama: star_group.069
+  > Posisi: x=-5.86, y=24.60, z=6.34
+  > Dimensi: p=0.26, l=0.04, t=0.24
+Nama: star_group.070
+  > Posisi: x=-5.02, y=24.48, z=6.60
+  > Dimensi: p=0.25, l=0.07, t=0.24
+Nama: star_group.071
+  > Posisi: x=-4.06, y=24.45, z=6.57
+  > Dimensi: p=0.25, l=0.26, t=0.33
+Nama: star_group.072
+  > Posisi: x=-3.80, y=25.17, z=6.88
+  > Dimensi: p=0.26, l=0.04, t=0.24
+Nama: star_group.073
+  > Posisi: x=-5.22, y=25.18, z=6.33
+  > Dimensi: p=0.17, l=0.32, t=0.33
+Nama: star_group.074
+  > Posisi: x=-5.55, y=25.82, z=6.01
+  > Dimensi: p=0.02, l=0.36, t=0.33
+Nama: star_group.075
+  > Posisi: x=-4.75, y=25.41, z=6.06
+  > Dimensi: p=0.22, l=0.14, t=0.24
+Nama: star_group.076
+  > Posisi: x=-4.76, y=25.79, z=6.13
+  > Dimensi: p=0.21, l=0.30, t=0.33
+Nama: star_group.077
+  > Posisi: x=-3.19, y=25.65, z=5.57
+  > Dimensi: p=0.20, l=0.17, t=0.24
+Nama: star_group.078
+  > Posisi: x=14.17, y=22.75, z=6.58
+  > Dimensi: p=0.17, l=0.20, t=0.24
+Nama: star_group.079
+  > Posisi: x=14.80, y=23.08, z=6.54
+  > Dimensi: p=0.07, l=0.25, t=0.24
+Nama: star_group.080
+  > Posisi: x=9.71, y=25.83, z=5.88
+  > Dimensi: p=0.16, l=0.21, t=0.24
+Nama: star_group.081
+  > Posisi: x=8.18, y=25.81, z=5.84
+  > Dimensi: p=0.23, l=0.12, t=0.24
+Nama: Object_216
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=21.62, l=5.35, t=5.09
+Nama: Object_222
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.30, l=2.11, t=5.47
+Nama: Object_225
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.11, l=3.30, t=5.47
+Nama: Object_228
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.30, l=2.11, t=5.47
+Nama: Object_231
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.30, l=2.11, t=5.47
+Nama: Object_234
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.30, l=2.11, t=5.47
+Nama: Object_237
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.30, l=2.11, t=5.47
+Nama: arcade_lam_trash
+  > Posisi: x=-14.29, y=28.97, z=6.19
+  > Dimensi: p=0.64, l=0.64, t=0.64
+Nama: flicker_lamp
+  > Posisi: x=-7.02, y=43.36, z=6.10
+  > Dimensi: p=0.64, l=0.64, t=0.64
+Nama: normal_lamp.001
+  > Posisi: x=12.96, y=38.68, z=6.12
+  > Dimensi: p=0.64, l=0.64, t=0.64
+Nama: normal_lamp.002
+  > Posisi: x=14.95, y=55.24, z=6.01
+  > Dimensi: p=0.64, l=0.64, t=0.64
+Nama: Object_240
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=29.75, l=52.30, t=1.59
+Nama: Object_240.001
+  > Posisi: x=-5.00, y=1.50, z=0.00
+  > Dimensi: p=0.51, l=0.51, t=1.24
+Nama: Object_242
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=29.76, l=52.32, t=0.55
+Nama: Object_242.001
+  > Posisi: x=-5.00, y=1.50, z=0.00
+  > Dimensi: p=0.53, l=0.53, t=0.19
+Nama: spawn_lamp
+  > Posisi: x=1.00, y=3.45, z=6.37
+  > Dimensi: p=0.64, l=0.64, t=0.64
+Nama: Object_245
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.47, l=0.38, t=0.35
+Nama: Object_246
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.34, l=0.34, t=0.56
+Nama: fan_blade
+  > Posisi: x=4.37, y=2.49, z=3.76
+  > Dimensi: p=1.30, l=0.67, t=1.39
+Nama: Object_251
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.46, l=0.35, t=0.43
+Nama: Object_254
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.11, l=3.30, t=5.47
+Nama: Object_257
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.11, l=3.30, t=5.47
+Nama: arcade_screen_1
+  > Posisi: x=-20.09, y=23.27, z=3.80
+  > Dimensi: p=0.47, l=2.32, t=1.59
+Nama: Object_268
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.40, l=2.79, t=5.79
+Nama: Object_269
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.17, l=2.62, t=5.20
+Nama: Object_270
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.14, l=2.37, t=0.68
+Nama: Object_273
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.59, l=1.78, t=0.23
+Nama: Object_274
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.28, l=1.40, t=0.28
+Nama: Object_261
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_262
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: Object_265
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_266
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: arcade_screen_2
+  > Posisi: x=-20.09, y=27.06, z=3.80
+  > Dimensi: p=0.47, l=2.32, t=1.59
+Nama: Object_285
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.40, l=2.79, t=5.79
+Nama: Object_286
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.17, l=2.62, t=5.20
+Nama: Object_288
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.14, l=2.37, t=0.68
+Nama: Object_290
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.59, l=1.78, t=0.23
+Nama: Object_291
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.28, l=1.40, t=0.28
+Nama: Object_278
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_279
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: Object_282
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_283
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: Object_302
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.40, l=2.79, t=5.79
+Nama: Object_303
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.17, l=2.62, t=5.20
+Nama: Object_304
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.47, l=2.32, t=1.59
+Nama: Object_305
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.14, l=2.37, t=0.68
+Nama: Object_307
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.59, l=1.78, t=0.23
+Nama: Object_308
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.28, l=1.40, t=0.28
+Nama: Object_295
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_296
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: Object_299
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_300
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: arcade_screen_4
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.47, l=2.32, t=1.59
+Nama: Object_319
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.40, l=2.79, t=5.79
+Nama: Object_320
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.17, l=2.62, t=5.20
+Nama: Object_322
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.14, l=2.37, t=0.68
+Nama: Object_324
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.59, l=1.78, t=0.23
+Nama: Object_325
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.28, l=1.40, t=0.28
+Nama: Object_312
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_313
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: Object_316
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.12, l=0.10, t=0.32
+Nama: Object_317
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: arcade_screen_5
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.32, l=0.47, t=1.59
+Nama: Object_336
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.79, l=3.40, t=5.79
+Nama: Object_337
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.62, l=3.17, t=5.20
+Nama: Object_339
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.37, l=1.14, t=0.68
+Nama: Object_341
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.78, l=0.59, t=0.23
+Nama: Object_342
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.40, l=0.28, t=0.28
+Nama: Object_329
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.10, l=0.12, t=0.32
+Nama: Object_330
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: Object_333
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.10, l=0.12, t=0.32
+Nama: Object_334
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.17, l=0.17, t=0.17
+Nama: Object_345
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.96, l=3.31, t=1.85
+Nama: Object_348
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=0.93, l=0.93, t=0.06
+Nama: Object_350
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.21, l=1.21, t=0.07
+Nama: Object_352
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.16, l=1.16, t=1.73
+Nama: Object_355
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.32, l=1.95, t=0.69
+Nama: Object_357
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.66, l=0.41, t=0.19
+Nama: Object_360
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.66, l=0.40, t=0.19
+Nama: Object_362
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=2.32, l=1.95, t=0.69
+Nama: Object_365
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.66, l=0.40, t=0.19
+Nama: Object_367
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=3.29, l=2.34, t=1.04
+Nama: exit_logo
+  > Posisi: x=36.79, y=59.42, z=6.49
+  > Dimensi: p=1.71, l=0.14, t=0.79
+Nama: Object_582
+  > Posisi: x=0.00, y=0.00, z=0.00
+  > Dimensi: p=1.71, l=0.14, t=0.79
+Nama: Object_542.001
+  > Posisi: x=0.00, y=20.20, z=0.00
+  > Dimensi: p=2.37, l=2.06, t=0.12
+Nama: Object_501.001
+  > Posisi: x=0.00, y=20.20, z=0.00
+  > Dimensi: p=1.74, l=1.74, t=0.57
+Nama: ceilling_lamp_white_spot.001
+  > Posisi: x=44.45, y=23.45, z=6.90
+  > Dimensi: p=1.45, l=1.45, t=0.28
+
+[DAFTAR MATERIAL]
+- arcade_screen
+- black
+- blue
+- bonnie1
+- bonnie2
+- chica
+- chica_beak
+- desk
+- desk.001
+- Dots Stroke
+- foxy1
+- foxy2
+- Freddy1
+- Freddy2
+- glass
+- green
+- light
+- lined_paper
+- Material
+- material
+- Material.001
+- Material.002
+- Material.003
+- Material.004
+- Material.005
+- Material.006
+- Material.007
+- material_0
+- material_26
+- metal
+- office_floor
+- office_walls
+- puppet_white
+- red_glow
+- shadeless
+- Teeth.001
+- tile_floor
+- trashcan
+- vent
+- walls
+- white
+- wires
+- wires.001
+- yellow
